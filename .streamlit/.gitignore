@@ -1,0 +1,10 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtualenvs
+venv/
+.env/
+
+# Streamlit secrets (DO NOT commit this)
+.streamlit/secrets.toml
